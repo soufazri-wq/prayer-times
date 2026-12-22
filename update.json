@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "1.30",
+  "versionCode": 32,
+  "versionName": "1.31",
   "apkUrl": "https://github.com/soufazri-wq/prayer-times/releases/latest/download/Prayer-Times.apk",
-  "apkSize": 717806,
-  "apkSha256": "0a2f4ab3fc9fdd348f812bb67e03859fe1b1abc4af724e0a2cdbcb4492b25ef7",
-  "notes": "تحميل النسخة الجديدة صار داخل البرنامج بخط تقدم ونسبة مئوية، وتبقى مدينتك وإعداداتك كما هي."
+  "apkSize": 721902,
+  "apkSha256": "8921e4fe45e5fd39713532cac463e1968254cedbe9dc9453d542aef2c30c352a",
+  "notes": "إصلاح بطاقة التحديث: زرا التحميل ولاحقًا ظاهران دائمًا مهما طال النص، وتبقى مدينتك وإعداداتك كما هي."
 }
