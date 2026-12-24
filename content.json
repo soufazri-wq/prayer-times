@@ -1,0 +1,21 @@
+{
+  "contentVersion": 1,
+  "notes": "تحديث المحتوى من داخل البرنامج: الرزنامة والأذكار تنزّل بنسبة واضحة وتدخل مباشرة دون شاشة تثبيت.",
+  "calendar": {
+    "hijriYear": 1448,
+    "revision": 1,
+    "bundleUrl": "https://raw.githubusercontent.com/soufazri-wq/prayer-times/main/calendar-1448.gz",
+    "sizeBytes": 22519,
+    "sha256": "db3017644b3fe573d0ff264a223498f71bf74582ee303aab10b8de532a1e6d61",
+    "startDate": "2026-06-16",
+    "endDate": "2027-06-05"
+  },
+  "adhkar": {
+    "revision": 2,
+    "bundleUrl": "https://raw.githubusercontent.com/soufazri-wq/prayer-times/main/adhkar-2.gz",
+    "sizeBytes": 12513,
+    "sha256": "272536aba26f00dd2f40e2346d835e996ed2dbca68243deb21a87dad8534ab52",
+    "categories": 36,
+    "items": 158
+  }
+}
