@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "1.32",
+  "versionCode": 34,
+  "versionName": "1.33",
   "apkUrl": "https://github.com/soufazri-wq/prayer-times/releases/latest/download/Prayer-Times.apk",
-  "apkSize": 725998,
-  "apkSha256": "855a84ba1a5b79b2da3774ddd7ab7d9fe43ac3dbb0a2a4b3b4ea736524b91f08",
-  "notes": "تحديث المحتوى من داخل البرنامج: الرزنامة والأذكار تنزّل بنسبة واضحة وتدخل مباشرة دون شاشة تثبيت، وتبقى إعداداتك كما هي."
+  "apkSize": 926771,
+  "apkSha256": "88215ffa3d98460d80cbe241d81cc55367954c3e83c5b37e7e05c05d029d5fc4",
+  "notes": "الويدجت الشفاف الزجاجي صار يعدّ للإقامة بعد الأذان كالشامل، وكل نصوصه بخط أميري العريض."
 }
