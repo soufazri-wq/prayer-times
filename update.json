@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "1.33",
+  "versionCode": 35,
+  "versionName": "1.34",
   "apkUrl": "https://github.com/soufazri-wq/prayer-times/releases/latest/download/Prayer-Times.apk",
   "apkSize": 926771,
-  "apkSha256": "88215ffa3d98460d80cbe241d81cc55367954c3e83c5b37e7e05c05d029d5fc4",
-  "notes": "الويدجت الشفاف الزجاجي صار يعدّ للإقامة بعد الأذان كالشامل، وكل نصوصه بخط أميري العريض."
+  "apkSha256": "a672a351625f7930caa5498247e8c304ea712febce399ccd9226d82d179c9730",
+  "notes": "لمسة تصميم جديدة للواجهة الرئيسية: مدينة بشريحة ذهبية وإقامة أوضح وشريط سفلي بأسماء كاملة."
 }
